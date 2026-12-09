@@ -46,7 +46,7 @@
 
 ## 💼 Experience
 
-> 🚑 **Stealth AI Startup** — *Software Engineering Intern* · Jul 2026 – Present
+> 🚑 **Stealth AI Startup** — *Software Engineering Intern* · Jul 2026 – Oct 2026
 > 
 > Architected HIPAA-compliant front-end and secure data pipeline for an EMS application. Built intuitive mobile UIs for high-stress clinical environments.
 
