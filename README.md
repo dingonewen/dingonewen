@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8aadf4&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+Yiwen+Ding;AI+Engineer+Candidate+@+UPenn;Builder+Who+Communicates; Bridging+Engineering+and+Business" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8aadf4&center=true&vCenter=true&width=650&lines=Hi+there%2C+I%27m+Yiwen+Ding;Builder+Who+Communicates;Bridging+Engineering+and+Business" alt="Typing SVG" />
 
 <p align="center">
   <strong>AI & Software Engineering | Technical GTM | Product & Program Management</strong>
